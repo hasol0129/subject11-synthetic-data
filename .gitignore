@@ -1,0 +1,17 @@
+# 파이썬 코드만 올림 (데이터·모델·영상·노트 제외)
+*
+!*/
+!.gitignore
+!README.md
+!*.py
+!requirements.txt
+!pyproject.toml
+!uv.lock
+!configs/*.json
+!web/*.html
+
+.venv/
+data/
+__pycache__/
+roi_temp/
+.env
