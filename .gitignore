@@ -9,6 +9,8 @@
 !uv.lock
 !configs/*.json
 !web/*.html
+!docs/*.png
+!docs/*.jpg
 
 .venv/
 data/
