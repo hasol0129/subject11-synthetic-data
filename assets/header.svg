@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420"><defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .05 0"/></filter><style>.px{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}</style></defs>
+<rect width="1200" height="420" rx="20" fill="#f6f1e7"/><rect width="1200" height="420" rx="20" filter="url(#grain)"/>
+<text x="64" y="64" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" letter-spacing="3" fill="#7a6f60">SUBJECT 11 — SYNTHETIC DATA</text>
+<text x="1136" y="64" text-anchor="end" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" letter-spacing="3" fill="#7a6f60">AUGMENT · VAE · QA · LEAKAGE</text>
+<line x1="64" y1="80" x2="1136" y2="80" stroke="#2b2620" stroke-opacity=".15"/>
+<text x="58" y="190" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="96" fill="#2b2620" letter-spacing="-2">Synthetic</text>
+<text x="58" y="290" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="96" font-style="italic" fill="#c8102e" letter-spacing="-2">Fruit.</text>
+<text x="64" y="338" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17" fill="#4a4237">사과 사진을 838장으로 늘리고, 늘린 데이터가 쓸 만한지까지 검증한다.</text>
+<text x="64" y="366" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="14" fill="#7a6f60">Fruits-360 Apple Red 1 · Banana 1  /  증강 · VAE · 사람 검수 · 데이터 누수 점검</text>
+<g class="bob"><g><path d="M700 165.4 C619.5 132.5 605.5 244.5 661.5 286.5 C682.5 298.4 717.5 298.4 738.5 286.5 C794.5 244.5 780.5 132.5 700 165.4Z" fill="#c8102e"/><ellipse cx="670.6" cy="202.5" rx="11.200000000000001" ry="22.400000000000002" fill="#fff" fill-opacity=".28" transform="rotate(20 670.6 202.5)"/><path d="M700 165.4 Q703.5 139.5 712.6 129.0" stroke="#5b3a1e" stroke-width="5.6000000000000005" fill="none" stroke-linecap="round"/><path d="M708.4 143.0 C735.0 118.5 766.5 136.0 770.0 146.5 C749.0 160.5 724.5 157.0 708.4 143.0Z" fill="#4a7c3a"/></g></g>
+<g class="bob" style="animation-delay:-2s"><g transform="translate(600 300) scale(0.62) rotate(-18)"><path d="M0 0 C40 70 150 95 230 40 C238 34 246 38 242 48 C170 135 30 120 -12 10 C-15 2 -4 -6 0 0Z" fill="#e0a100"/><path d="M8 18 C60 80 150 92 222 50" stroke="#b07d00" stroke-width="3" fill="none" stroke-opacity=".5"/><path d="M-12 10 L-24 4 L-18 -6 L-4 -2Z" fill="#6b4a1a"/><circle cx="238" cy="44" r="5" fill="#3d2b12"/></g></g>
+<text x="690" y="392" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-style="italic" font-size="15" fill="#7a6f60">original</text>
+<path d="M800 230 H860" stroke="#2b2620" stroke-width="1.2"/><path d="M852 224 L862 230 L852 236" fill="none" stroke="#2b2620" stroke-width="1.2"/>
+<text x="830" y="216" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#7a6f60">VAE</text>
+<rect class="px" style="animation-delay:0.00s" x="880" y="118" width="54" height="54" rx="6" fill="#c8102e" fill-opacity=".85"/>
+<circle cx="907" cy="147" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:0.18s" x="942" y="118" width="54" height="54" rx="6" fill="#d6343f" fill-opacity=".85"/>
+<circle cx="969" cy="147" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:0.36s" x="1004" y="118" width="54" height="54" rx="6" fill="#e0a100" fill-opacity=".85"/>
+<circle cx="1031" cy="147" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:0.54s" x="1066" y="118" width="54" height="54" rx="6" fill="#c8102e" fill-opacity=".85"/>
+<circle cx="1093" cy="147" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:0.72s" x="880" y="180" width="54" height="54" rx="6" fill="#b8432c" fill-opacity=".85"/>
+<circle cx="907" cy="209" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:0.90s" x="942" y="180" width="54" height="54" rx="6" fill="#e5b52a" fill-opacity=".85"/>
+<circle cx="969" cy="209" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:1.08s" x="1004" y="180" width="54" height="54" rx="6" fill="#c8102e" fill-opacity=".85"/>
+<circle cx="1031" cy="209" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:1.26s" x="1066" y="180" width="54" height="54" rx="6" fill="#d6343f" fill-opacity=".85"/>
+<circle cx="1093" cy="209" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:1.44s" x="880" y="242" width="54" height="54" rx="6" fill="#e0a100" fill-opacity=".85"/>
+<circle cx="907" cy="271" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:1.62s" x="942" y="242" width="54" height="54" rx="6" fill="#c8102e" fill-opacity=".85"/>
+<circle cx="969" cy="271" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:1.80s" x="1004" y="242" width="54" height="54" rx="6" fill="#b8432c" fill-opacity=".85"/>
+<circle cx="1031" cy="271" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:1.98s" x="1066" y="242" width="54" height="54" rx="6" fill="#e5b52a" fill-opacity=".85"/>
+<circle cx="1093" cy="271" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:2.16s" x="880" y="304" width="54" height="54" rx="6" fill="#c8102e" fill-opacity=".85"/>
+<circle cx="907" cy="333" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:2.34s" x="942" y="304" width="54" height="54" rx="6" fill="#d6343f" fill-opacity=".85"/>
+<circle cx="969" cy="333" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:2.52s" x="1004" y="304" width="54" height="54" rx="6" fill="#e0a100" fill-opacity=".85"/>
+<circle cx="1031" cy="333" r="17" fill="#fff" fill-opacity=".14"/>
+<rect class="px" style="animation-delay:2.70s" x="1066" y="304" width="54" height="54" rx="6" fill="#c8102e" fill-opacity=".85"/>
+<circle cx="1093" cy="333" r="17" fill="#fff" fill-opacity=".14"/>
+<text x="1004" y="392" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-style="italic" font-size="15" fill="#7a6f60">generated · latent 32</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600"><defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .05 0"/></filter><style>.dot{animation:d 2.4s ease-in-out infinite}@keyframes d{0%,100%{transform:scale(1)}50%{transform:scale(1.6)}}</style></defs>
+<rect width="1200" height="600" rx="20" fill="#f6f1e7"/><rect width="1200" height="600" rx="20" filter="url(#grain)"/>
+<text x="64" y="64" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" letter-spacing="3" fill="#7a6f60">PIPELINE — DAY 01, EIGHT STEPS</text>
+<text x="64" y="112" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="40" fill="#2b2620">From one apple <tspan font-style="italic" fill="#c8102e">to a dataset.</tspan></text>
+<line x1="100" y1="210" x2="1100" y2="210" stroke="#2b2620" stroke-opacity=".25"/>
+<circle class="dot" style="animation-delay:0.00s;transform-origin:100px 210px" cx="100" cy="210" r="5" fill="#2b2620"/>
+<text x="100" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">00</text>
+<text x="100" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">Env</text>
+<text x="100" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">CUDA · 버전</text>
+<circle class="dot" style="animation-delay:0.25s;transform-origin:243px 210px" cx="243" cy="210" r="5" fill="#2b2620"/>
+<text x="243" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">01</text>
+<text x="243" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">Check</text>
+<text x="243" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">수 · 손상 파일</text>
+<circle class="dot" style="animation-delay:0.50s;transform-origin:386px 210px" cx="386" cy="210" r="5" fill="#2b2620"/>
+<text x="386" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">02</text>
+<text x="386" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">Split</text>
+<text x="386" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">그룹 단위</text>
+<circle class="dot" style="animation-delay:0.75s;transform-origin:529px 210px" cx="529" cy="210" r="5" fill="#2b2620"/>
+<text x="529" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">03</text>
+<text x="529" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">Preview</text>
+<text x="529" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">증강 미리보기</text>
+<circle class="dot" style="animation-delay:1.00s;transform-origin:671px 210px" cx="671" cy="210" r="5" fill="#e0a100"/>
+<text x="671" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">04</text>
+<text x="671" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">Augment</text>
+<text x="671" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">train만 838</text>
+<circle class="dot" style="animation-delay:1.25s;transform-origin:814px 210px" cx="814" cy="210" r="5" fill="#c8102e"/>
+<text x="814" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">05</text>
+<text x="814" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">VAE</text>
+<text x="814" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">latent 32</text>
+<circle class="dot" style="animation-delay:1.50s;transform-origin:957px 210px" cx="957" cy="210" r="5" fill="#2b2620"/>
+<text x="957" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">06</text>
+<text x="957" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">QA</text>
+<text x="957" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">사람 검수</text>
+<circle class="dot" style="animation-delay:1.75s;transform-origin:1100px 210px" cx="1100" cy="210" r="5" fill="#c8102e"/>
+<text x="1100" y="180" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#7a6f60">07</text>
+<text x="1100" y="246" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="20" fill="#2b2620">Leakage</text>
+<text x="1100" y="270" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12.5" fill="#7a6f60">중복 0</text>
+<line x1="64" y1="320" x2="1136" y2="320" stroke="#2b2620" stroke-opacity=".15"/>
+<text x="64" y="356" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" letter-spacing="3" fill="#7a6f60">COURSE ROADMAP</text>
+<text x="64" y="430" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="54" fill="#c8102e">01</text>
+<text x="64" y="470" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="700" fill="#2b2620">Augmentation · VAE</text>
+<text x="64" y="494" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="13" fill="#7a6f60">Apple Red 1</text>
+<rect x="64" y="512" width="56" height="22" rx="11" fill="#c8102e" stroke="#c8102e"/><text x="92.0" y="527" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#fff">DONE</text>
+<text x="282" y="430" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="54" fill="#c9bfae">02</text>
+<text x="282" y="470" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="700" fill="#7a6f60">GAN · WGAN-GP · Diffusion</text>
+<text x="282" y="494" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="13" fill="#7a6f60">생성 모델 비교</text>
+<rect x="282" y="512" width="50" height="22" rx="11" fill="none" stroke="#c9bfae"/><text x="307.0" y="527" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#7a6f60">NEXT</text>
+<text x="500" y="430" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="54" fill="#c9bfae">03</text>
+<text x="500" y="470" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="700" fill="#7a6f60">Cut-Paste · YOLO BBox</text>
+<text x="500" y="494" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="13" fill="#7a6f60">Detection용 합성</text>
+<rect x="500" y="512" width="50" height="22" rx="11" fill="none" stroke="#c9bfae"/><text x="525.0" y="527" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#7a6f60">NEXT</text>
+<text x="718" y="430" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="54" fill="#c9bfae">04</text>
+<text x="718" y="470" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="700" fill="#7a6f60">BlenderProc · YCB-V</text>
+<text x="718" y="494" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="13" fill="#7a6f60">3D 렌더 합성</text>
+<rect x="718" y="512" width="50" height="22" rx="11" fill="none" stroke="#c9bfae"/><text x="743.0" y="527" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#7a6f60">NEXT</text>
+<text x="936" y="430" font-family="Georgia,'Times New Roman','Noto Serif KR',serif" font-size="54" fill="#c9bfae">05</text>
+<text x="936" y="470" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="700" fill="#7a6f60">KTH Keypoint Sequence</text>
+<text x="936" y="494" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="13" fill="#7a6f60">시퀀스 증강 · 검증</text>
+<rect x="936" y="512" width="50" height="22" rx="11" fill="none" stroke="#c9bfae"/><text x="961.0" y="527" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#7a6f60">NEXT</text>
+</svg>
