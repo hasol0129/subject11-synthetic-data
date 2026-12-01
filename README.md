@@ -11,6 +11,8 @@
 
 </div>
 
+<p align="center"><img src="docs/pipeline.png" width="100%" alt="pipeline"/></p>
+
 > 진행 중인 교과라 일차가 끝날 때마다 내용을 추가합니다. (현재 Day 01 완료)
 
 ---
@@ -54,21 +56,6 @@ flowchart LR
     F --> I
     C --> G --> J
     E --> J
-```
-
-### 데이터 흐름
-
-```mermaid
-flowchart LR
-    A[원본 이미지] --> B[중복·손상 점검]
-    B --> C[source 그룹 단위<br/>train / val / test 분할]
-    C --> D[train만 증강<br/>밝기 · 회전 · 블러 · 노이즈]
-    C --> E[VAE 학습<br/>64x64 · latent 32]
-    D --> F[출처 해시 · 파라미터 기록]
-    E --> G[재구성 · 랜덤 생성 샘플]
-    F --> H[사람 검수용 QA 그리드]
-    G --> H
-    H --> I[누수 점검<br/>split 간 중복 0 확인]
 ```
 
 ---
